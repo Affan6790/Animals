@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Wildlife</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        /* Navigation — on top of hero image */
+        nav {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 30px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #FFFFFF;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            opacity: 0.95;
+            transition: opacity 0.25s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+        }
+
+        /* Hero Section — big beautiful background image */
+        .hero {
+            width: 100%;
+            height: 420px;
+            background: url('contact-hero.jpg') no-repeat center center;
+            background-size: cover;
+            display: flex;
+            align-items: flex-end;
+            padding: 0 60px 70px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(44, 95, 45, 0.4);
+        }
+
+        .hero h1 {
+            position: relative;
+            z-index: 2;
+            color: #FFFFFF;
+            font-size: 72px;
+            font-weight: 300;
+            letter-spacing: 4px;
+        }
+
+        /* Main Content */
+        main {
+            background-color: #FFFFFF;
+            padding: 70px 60px;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        .contact-item {
+            margin-bottom: 55px;
+        }
+
+        .contact-item h2 {
+            font-size: 14px;
+            color: #2C5F2D;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .contact-item p {
+            font-size: 17px;
+            line-height: 1.9;
+            color: #333333;
+        }
+
+        .contact-item a {
+            color: #2C5F2D;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2C5F2D;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 35px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">🦓 Wildlife</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="mammals.html">Mammals</a></li>
+            <li><a href="birds.html">Birds</a></li>
+            <li><a href="reptiles.html">Reptiles</a></li>
+            <li><a href="training.html">Pet Training</a></li>
+            <li><a href="shop.html">Pet Food Shop</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Contact</h1>
+    </section>
+
+    <main>
+        <div class="contact-item">
+            <h2>📍 Address</h2>
+            <p>Wildlife Organization<br>
+                Kuala Lumpur, Malaysia</p>
+        </div>
+
+        <div class="contact-item">
+            <h2>📞 Phone Number</h2>
+            <p>General: +60 11-3686 1389<br>
+                WhatsApp: +60 11-1146 5470</p>
+        </div>
+
+        <div class="contact-item">
+            <h2>📧 Email</h2>
+            <p>General Inquiries: <a href="mailto:info@wildlife.com">info@wildlife.com</a><br>
+                Support: <a href="mailto:support@wildlife.com">support@wildlife.com</a></p>
+        </div>
+
+        <div class="contact-item">
+            <h2>⏰ Operating Hours</h2>
+            <p>Monday — Friday: 9:00 AM – 5:00 PM<br>
+                Saturday: 9:00 AM – 1:00 PM<br>
+                Sunday & Public Holidays: Closed</p>
+        </div>
+    </main>
+
+    <footer>
+        © 2026 Wildlife — All About Animals
+    </footer>
+
+</body>
+
+</html>

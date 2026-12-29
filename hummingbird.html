@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+       
+    <meta charset="UTF-8">
+       
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hummingbird — Wildlife</title>
+        <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        nav {
+            background-color: #2C5F2D;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #FFFFFF;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 35px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #97BC62;
+        }
+
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            overflow: hidden;
+        }
+
+        .hero-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .play-icon {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 40px;
+            background: rgba(255, 255, 255, 0.7);
+            border: none;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            cursor: pointer;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 60px;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+        }
+
+        main {
+            padding: 50px 40px;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #FFFFFF;
+            min-height: 80vh;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #2C5F2D;
+            text-decoration: none;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+
+        .back-link:hover {
+            color: #97BC62;
+        }
+
+        .animal-img {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 0 auto 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-box {
+            background-color: #F9F9F9;
+            border-left: 4px solid #2C5F2D;
+            padding: 30px;
+            margin-bottom: 50px;
+            border-radius: 6px;
+        }
+
+        .info-box p {
+            margin: 12px 0;
+            font-size: 16px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .info-box strong {
+            color: #2C5F2D;
+            min-width: 160px;
+            display: inline-block;
+        }
+
+        h2 {
+            font-size: 26px;
+            color: #2C5F2D;
+            margin: 45px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #97BC62;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: #2C5F2D;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+        <nav>
+                <div class="logo"> Wildlife</div>
+                <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mammals.html">Mammals</a></li>
+                        <li><a href="birds.html">Birds</a></li>
+                        <li><a href="reptiles.html">Reptiles</a></li>
+                        <li><a href="training.html">Pet Training & Care</a></li>
+                        <li><a href="shop.html">Pet Food Shop</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+            </nav>
+
+        <div class="hero">
+                <video id="heroVideo" class="hero-video" loop>
+                       
+            <source src="This is Hummingbird Heaven _ United States of Animals.mp4" type="video/mp4">
+                        .
+                   
+        </video>
+                <button id="playPauseBtn" class="play-icon"></button>
+                <div class="hero-overlay">
+                        <h1> HUMMINGBIRD</h1>
+                    </div>
+            </div>
+
+       
+    <script>
+        const video = document.getElementById('heroVideo');
+        const btn = document.getElementById('playPauseBtn');
+
+        video.muted = true;
+        video.play();
+
+        btn.addEventListener('click', function () {
+            if (video.muted) {
+                video.muted = false;
+                btn.textContent = "";
+            } else {
+                video.muted = true;
+                btn.textContent = "";
+            }
+        });
+    </script>
+
+        <main>
+                <a href="birds.html" class="back-link">← Back to Birds</a>
+
+                <img src="humming-bird.jpg" alt="Hummingbird" class="animal-img">
+
+                <div class="info-box">
+                        <p><strong>COMMON NAME:</strong> Hummingbird</p>
+                        <p><strong>SCIENTIFIC NAME:</strong> Trochilidae</p>
+                        <p><strong>ANIMAL TYPE:</strong> Bird</p>
+                        <p><strong>DIET:</strong> Nectar & small insects</p>
+                        <p><strong>GROUP NAME:</strong> A Charm</p>
+                        <p><strong>AVERAGE LIFESPAN:</strong> 3 to 5 years, some up to 12</p>
+                        <p><strong>SIZE:</strong> 2 to 8 inches — the smallest birds on Earth!</p>
+                        <p><strong>WEIGHT:</strong> 0.07 to 0.7 ounces — lighter than a penny!</p>
+                    </div>
+
+                <h2> Where They Live</h2>
+                <p>Hummingbirds are found only in the Americas — from the cold forests of Alaska all the way down to the
+            tropical jungles of South America. They love places with lots of colourful flowers, because that's where
+            their favourite food grows!</p>
+
+                <h2> What They Eat</h2>
+                <p>They drink sweet nectar from deep inside flowers using their long, thin tongues. They also catch tiny
+            insects for protein. Because their metabolism is so fast, a hummingbird must eat every 10 to 15 minutes!
+            They can visit up to 2,000 flowers in a single day!</p>
+
+                <h2> Amazing Facts</h2>
+                <p>Hummingbirds are the only birds that can fly backwards and even upside down! Their wings beat
+            incredibly fast — up to 80 times per second! That's exactly where their name comes from — the humming sound
+            their wings make while hovering in mid-air.</p>
+                <p>Their tiny hearts beat over 1,200 times per minute! To save energy at night when it's cold, they can
+            go into a deep sleep-like state called torpor, slowing their heart rate way down.</p>
+
+                <h2> Interacting with Hummingbirds</h2>
+                <p>You can attract hummingbirds to your garden by planting bright, colourful flowers like hibiscus or
+            petunias, or hanging up a sugar-water feeder. But never try to catch or touch one — they are incredibly
+            delicate! Just sit quietly and watch them zoom around like tiny colourful jewels in the sky!</p>
+            </main>
+
+        <footer>
+                © 2026 Wildlife — All About Animals
+            </footer>
+</body>
+
+</html>
